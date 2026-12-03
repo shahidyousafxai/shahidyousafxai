@@ -1,26 +1,141 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Shahid Bahadur
-=======================================================================================================================================
-
-MERN and React Native Developer
--------------------------------
-
-Senior Software Engineer (MERN & React Native) with nearly 5 years of experience building production web & mobile applications with MongoDB, Express.js, React.js and Node.js, plus Next.js, TypeScript and React Naive. Designs RESTful APIs with JWT authentication and Mongoose data models and builds the React.js front ends that consume them for marketplace, ERP and SaaS platforms. Owns features end to end, works directly with clients, manages Jira sprints and has mentored interns in Agile/Scrum teams.
-
-* 🌍  I'm based in Lahore, Pakistan
-* ✉️  You can contact me at [shahid.yusafxai@gmail.com](mailto:shahid.yusafxai@gmail.com)
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a> <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a> <a href="https://developer.apple.com/xcode/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xcode-colored.svg" alt="XCode" title="XCode" width="36" height="36" /></a> <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a> <a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a> <a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" alt="JQuery" title="JQuery" width="36" height="36" /></a> <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a> <a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" alt="Sass" title="Sass" width="36" height="36" /></a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a> <a href="https://chakra-ui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/chakra-colored.svg" alt="Chakra UI" title="Chakra UI" width="36" height="36" /></a> <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a> <a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" alt="Material UI" title="Material UI" width="36" height="36" /></a> <a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" alt="Redux" title="Redux" width="36" height="36" /></a> <a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a> <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a> <a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a> <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="Fast API" title="Fast API" width="36" height="36" /></a> <a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" alt="GraphQL" title="GraphQL" width="36" height="36" /></a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" title="Firebase" width="36" height="36" /></a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,100:06b6d4&height=210&section=header&text=Shahid%20Bahadur&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Senior%20Software%20Engineer%20%E2%80%A2%20MERN%20%26%20React%20Native&descSize=18&descAlignY=58" width="100%" alt="Shahid Bahadur" />
 </p>
 
-### Socials
+<p align="center">
+  <a href="https://portfolio-latest-26.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=06B6D4&center=true&vCenter=true&width=640&lines=I+build+products+from+API+to+UI+%F0%9F%9A%80;MongoDB+%E2%80%A2+Express+%E2%80%A2+React+%E2%80%A2+Node.js;Next.js+%26+React+Native+apps+in+production;5%2B+years+shipping+for+real+clients" alt="Typing intro" />
+  </a>
+</p>
 
-<p align="left">  <a href="https://www.github.com/ShahidYousafxai" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a>  <a href="http://www.medium.com/@shahidyousafxai" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" alt="Medium" title="Medium" /> </picture> </a>  <a href="https://www.linkedin.com/in/shahidyousafxai" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a>  <a href="https://www.stackoverflow.com/users/19213116/shahid-bahadur" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" alt="Stack Overflow" title="Stack Overflow" /> </picture> </a></p> 
-<a href="https://www.github.com/ShahidYousafxai" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/ShahidYousafxai?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+<p align="center">
+  <a href="https://portfolio-latest-26.vercel.app"><img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shahidyousafxai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@shahidyousafxai"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://stackoverflow.com/users/19213116/shahid-bahadur"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="mailto:shahid.yusafxai@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-### My GitHub Stats
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shahidyousafxai&label=Profile%20views&color=06b6d4&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/shahidyousafxai?tab=followers"><img src="https://img.shields.io/github/followers/shahidyousafxai?label=Followers&style=flat-square&color=06b6d4" alt="Followers" /></a>
+</p>
 
-<a href="http://www.github.com/ShahidYousafxai"><img src="https://github-readme-stats.vercel.app/api?username=ShahidYousafxai&show_icons=true&hide=contribs&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="ShahidYousafxai's GitHub stats" /></a>
+---
 
-<a href="https://github.com/ShahidYousafxai" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShahidYousafxai&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+## 👋 About me
+
+I'm a **Senior Software Engineer** based in **Lahore, Pakistan**, building production web and mobile apps with the **MERN stack, Next.js and React Native**. I own features end to end, from REST APIs and MongoDB data models to the React and React Native screens that use them, for marketplace, ERP and SaaS products.
+
+```js
+const shahid = {
+  role:        "Senior Software Engineer @ Maqware Solutions",
+  location:    "Lahore, Pakistan 🇵🇰",
+  stack:       ["MongoDB", "Express.js", "React.js", "Node.js", "Next.js", "React Native"],
+  focus:       "Full-stack ownership, from API to UI",
+  impact:      ["20% faster page loads", "40% smaller builds", "4 interns mentored"],
+  currently:   "Shipping client products and polishing my craft with AI-assisted dev",
+  askMeAbout:  ["React", "Next.js", "React Native", "Node.js APIs", "Design systems"],
+};
+```
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,graphql,redux,tailwind,materialui,html,css&perline=13" alt="Core stack" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,firebase,fastapi,python,vite,vercel&perline=10" alt="Tools" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose" />
+  <img src="https://img.shields.io/badge/React%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="React Query" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Ant%20Design-0170FE?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+</p>
+
+## 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 ILOLA</h3>
+      <sub><b>Brand–Creator Platform</b> · Frontend Lead</sub>
+      <p>Led frontend and client communication for a Next.js platform connecting brands with creators, used by <b>10,000+ users</b>. Built analytics event tracking and a per-theme font system.</p>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Rylyf</h3>
+      <sub><b>Backend · Customer App · Pro App</b> · Full-Stack</sub>
+      <p>Designed a single REST API and MongoDB data layer, plus the <b>two React Native apps</b> it powers. One backend, two products.</p>
+      <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏭 ShiftERP</h3>
+      <sub><b>ERP for Co-Packers</b> · Frontend</sub>
+      <p>Real-time inventory, production, order and shipping modules that give co-packers live visibility across operations.</p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Real--time-06B6D4?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔐 LuxeLocker</h3>
+      <sub><b>Luxury Storage Marketplace</b> · Web & Mobile</sub>
+      <p>Smart access and owner management tools across the React web app and the React Native mobile app.</p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🤝 DealNest</h3>
+      <sub><b>Digital Transactions & Business Deals</b> · Frontend</sub>
+      <p>Real-time buyer–seller chat over Socket.io, authentication, subscriptions and privacy-compliant data handling.</p>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio" /> <img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://portfolio-latest-26.vercel.app"><b>✨ See more on my portfolio →</b></a></p>
+
+## 💼 Experience
+
+| | Role | Company | When |
+|:-:|---|---|---|
+| 🟢 | **Senior Software Engineer** (MERN Stack) | Maqware Solutions | Apr 2023 – Present |
+| 🔵 | **Associate Software Engineer** (React.js) | BITLogix (Pvt) Ltd. | Jan 2022 – Apr 2023 |
+| 🟣 | **Mentor** | DevNation | Jul 2021 – Dec 2021 |
+
+🎓 **BS Software Engineering**, University of Science & Technology Bannu (2017 – 2022)
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shahidyousafxai&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=06b6d4&icon_color=06b6d4&text_color=8b949e" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidyousafxai&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=06b6d4&text_color=8b949e" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shahidyousafxai&hide_border=true&background=00000000&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shahidyousafxai&bg_color=00000000&color=8b949e&line=06b6d4&point=0e7490&area=true&area_color=06b6d4&hide_border=true&title_color=06b6d4" alt="Contribution graph" />
+</p>
+
+## 🤝 Let's connect
+
+<p align="center">
+  I'm always happy to talk about <b>full-stack JavaScript</b>, <b>React Native</b> and interesting product ideas.<br/>
+  Reach me at <a href="mailto:shahid.yusafxai@gmail.com">shahid.yusafxai@gmail.com</a> or on <a href="https://www.linkedin.com/in/shahidyousafxai/">LinkedIn</a>.
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:0e7490&height=120&section=footer" width="100%" alt="" />
+</p>
