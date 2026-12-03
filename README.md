@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Shahid Bahadur" />
+  Shahid Bahadur
 </p>
 
 <p align="center">
@@ -18,8 +18,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shahidyousafxai&label=Profile%20views&color=06b6d4&style=flat-square" alt="Profile views" />
-  <a href="https://github.com/shahidyousafxai?tab=followers"><img src="https://img.shields.io/github/followers/shahidyousafxai?label=Followers&style=flat-square&color=06b6d4" alt="Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=yousafxai&label=Profile%20views&color=06b6d4&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/yousafxai?tab=followers"><img src="https://img.shields.io/github/followers/shahidyousafxai?label=Followers&style=flat-square&color=06b6d4" alt="Followers" /></a>
 </p>
 
 ---
@@ -114,24 +114,6 @@ const shahid = {
 🎓 **BS Software Engineering**, University of Science & Technology Bannu (2017 – 2022)
 
 ## 📊 GitHub stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shahidyousafxai/shahidyousafxai/main/profile-summary-card-output/github_dark/0-profile-details.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/shahidyousafxai/shahidyousafxai/main/profile-summary-card-output/github/0-profile-details.svg" alt="Profile details" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shahidyousafxai/shahidyousafxai/main/profile-summary-card-output/github_dark/3-stats.svg" />
-    <img width="49%" src="https://raw.githubusercontent.com/shahidyousafxai/shahidyousafxai/main/profile-summary-card-output/github/3-stats.svg" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shahidyousafxai/shahidyousafxai/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-    <img width="49%" src="https://raw.githubusercontent.com/shahidyousafxai/shahidyousafxai/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="Most commit languages" />
-  </picture>
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=shahidyousafxai&hide_border=true&background=00000000&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
