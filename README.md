@@ -4,13 +4,13 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-latest-26.vercel.app">
+  <a href="https://shahidbahadur.vercel.app/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=06B6D4&center=true&vCenter=true&width=640&lines=I+build+products+from+API+to+UI+%F0%9F%9A%80;MongoDB+%E2%80%A2+Express+%E2%80%A2+React+%E2%80%A2+Node.js;Next.js+%26+React+Native+apps+in+production;5%2B+years+shipping+for+real+clients" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://portfolio-latest-26.vercel.app"><img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://shahidbahadur.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/shahidyousafxai/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://medium.com/@shahidyousafxai"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://stackoverflow.com/users/19213116/shahid-bahadur"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
@@ -101,7 +101,7 @@ const shahid = {
   </tr>
 </table>
 
-<p align="center"><a href="https://portfolio-latest-26.vercel.app"><b>✨ See more on my portfolio →</b></a></p>
+<p align="center"><a href="https://shahidbahadur.vercel.app"><b>✨ See more on my portfolio →</b></a></p>
 
 ## 💼 Experience
 
