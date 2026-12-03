@@ -119,13 +119,6 @@ const shahid = {
   <img src="https://streak-stats.demolab.com?user=shahidyousafxai&hide_border=true&background=00000000&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shahidyousafxai/shahidyousafxai/output/snake-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/shahidyousafxai/shahidyousafxai/output/snake.svg" alt="Contribution snake" />
-  </picture>
-</p>
-
 ## 🤝 Let's connect
 
 <p align="center">
