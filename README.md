@@ -1,7 +1,7 @@
 <!-- Header -->
-<p align="center">
+<h1 align="center">
   Shahid Bahadur
-</p>
+</h1>
 
 <p align="center">
   <a href="https://portfolio-latest-26.vercel.app">
